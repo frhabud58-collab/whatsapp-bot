@@ -1,0 +1,73 @@
+{
+  "orders": [
+    {
+      "id": "#442032",
+      "name": "محمد",
+      "phone": "0127446542",
+      "service": "📱 برمجة تطبيقات أندرويد و iOS",
+      "time": "٢٣‏/٣‏/٢٠٢٦، ١١:٣٤:٠٢ ص"
+    },
+    {
+      "id": "#026614",
+      "name": "شركة اكسفورد",
+      "phone": "0127444684",
+      "service": "📱 برمجة تطبيقات أندرويد و iOS",
+      "time": "٢٣‏/٣‏/٢٠٢٦، ١٠:٥٣:٤٦ ص",
+      "sessionId": "default"
+    },
+    {
+      "id": "#397240",
+      "name": "محمد",
+      "phone": "54392170492020",
+      "product": "📱 برمجة تطبيقات أندرويد و iOS",
+      "time": "٢٤‏/٣‏/٢٠٢٦، ٢:١٦:٠٢ ص",
+      "sessionId": "default"
+    }
+  ],
+  "sessions_config": {
+    "default": {
+      "config": {
+        "companyName": "شركة OXFORD للبرمجيات",
+        "welcomeMessage": "مرحباً بك في قسم الحلول البرمجية الذكية من *OXFORD*. 🚀",
+        "botMode": "company",
+        "webhookUrl": "",
+        "adminNumber": "",
+        "aiApiKey": "AIzaSyCU9nJby0RAv5c8HZt6WNKbXP3zylZzmIU",
+        "externalApiUrl": "",
+        "apiMethod": "POST"
+      },
+      "catalog": {
+        "products": [
+          {
+            "id": 1,
+            "name": "📱 برمجة تطبيقات أندرويد و iOS",
+            "price": "من 5,000",
+            "emoji": "📱",
+            "description": "تطبيقات احترافية بلغات Flutter و Native."
+          },
+          {
+            "id": 2,
+            "name": "🌐 تصميم أنظمة الويب والسحابة",
+            "price": "من 3,000",
+            "emoji": "🌐",
+            "description": "بناء بوابات إلكترونية وأنظمة إدارة بيانات."
+          },
+          {
+            "id": 3,
+            "name": "🤖 ربط الذكاء الاصطناعي (API)",
+            "price": "من 2,000",
+            "emoji": "🤖",
+            "description": "أتمتة العمليات وربط ChatGPT بشركتك."
+          }
+        ],
+        "shipping": []
+      }
+    }
+  },
+  "stats": {
+    "messagesReceived": 19,
+    "messagesSent": 10,
+    "activeUsers": 2,
+    "totalOrders": 3
+  }
+}
